@@ -80,7 +80,7 @@ class StudentInformationSystem:
     def delete_student(self):
         student_id = input("Enter Student ID to delete: ")
         if self.student_service.delete_student(student_id):
-            print("🗑️ Student deleted successfully.")
+            print(" Student deleted successfully.")
             self.logger.info(f"Deleted student: {student_id}")
         else:
             print(" Student not found.")
@@ -109,3 +109,4 @@ class StudentInformationSystem:
 if __name__ == "__main__":
     app = StudentInformationSystem()
     app.run()
+
